@@ -19,7 +19,7 @@ Glance is a random photo exchange for Android. Each photo you take goes to one s
 
 ## Free and Pro
 
-Glance is free, with 3 photos a day. Glance Pro is a subscription, €1.99 a month or €14.99 a year in the euro zone, for up to 20 photos a day.
+Glance is free, with 3 photos a day. Glance Pro is a subscription, €2.99 a month or €24.99 a year in the euro zone, for up to 10 photos a day. A pack of 10 photos costs €0.99, without subscription, and bought photos never expire.
 
 ## Privacy
 
