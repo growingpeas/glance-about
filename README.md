@@ -17,13 +17,13 @@ Glance is a random photo exchange for Android. Each photo you take goes to one s
 - Your place is blurred to about 8 km before anyone sees it, or not shared at all.
 - No ads.
 
-## Free and Pro
+## Free
 
-Glance is free, with 3 photos a day. Glance Pro is a subscription, €2.99 a month or €24.99 a year in the euro zone, for up to 10 photos a day. A pack of 10 photos costs €0.99, without subscription, and bought photos never expire.
+Glance is free, with 3 photos a day and no ads.
 
 ## Privacy
 
-Sign in with Google, so your album, your score and Pro follow you to a new phone. Your name and email are never shown to anyone. Location is approximate only, never precise and never in the background. Delete your account in the app at any time: your photos leave every album.
+Sign in with Google, so your album and your score follow you to a new phone. Your name and email are never shown to anyone. Location is approximate only, never precise and never in the background. Delete your account in the app at any time: your photos leave every album.
 
 For adults, 18 and older. In the spirit of the old Rando app; not affiliated with Rando or its makers.
 
